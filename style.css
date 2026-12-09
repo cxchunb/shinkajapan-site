@@ -252,3 +252,28 @@ footer .legalnav a{font-size:12px;color:#8fa8a1}
 .tag-s{display:inline-block;font-size:12px;background:#fff1d2;color:#8a6516;border-radius:20px;padding:1px 12px;margin-left:6px;font-weight:700}
 @media(max-width:900px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:none}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}.cards{grid-template-columns:1fr 1fr}.pay{grid-template-columns:1fr}.greet,.acc{grid-template-columns:1fr}.greet svg,.acc svg{max-width:260px;margin:0 auto}}
 @media(max-width:600px){.cards{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.acc li{flex-direction:column;gap:2px}.acc li b{width:auto}.faq summary{padding-left:58px}.faq .a{padding-left:58px}}
+
+.work{display:grid;grid-template-columns:1.1fr 1fr;gap:52px;align-items:center}
+.work-img{position:relative;margin:0}
+.work-img img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 18px 40px rgba(18,59,52,.14)}
+.work-img::before{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:#ffe9b8;left:-36px;top:-36px;z-index:-1}
+.work-img figcaption,.uses+.note{font-size:12px;color:var(--sub)}
+.work-img figcaption{margin-top:8px;text-align:right}
+.work p{color:var(--sub)}
+.mini{list-style:none;margin-top:20px;border-top:1px solid var(--line)}
+.mini li{padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;display:flex;gap:14px;align-items:baseline}
+.mini b{color:var(--coral);font-size:13px;letter-spacing:.08em}
+.mini li:nth-child(2) b{color:var(--mustard)}
+.mini li:nth-child(3) b{color:var(--teal)}
+.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.uses figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.uses figure:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(18,59,52,.1)}
+.uses img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.uses figcaption{padding:18px 22px 22px}
+.uses figcaption b{display:block;font-size:17px;color:var(--green-d);margin-bottom:4px}
+.uses figcaption span{display:block;font-size:14px;color:var(--sub);line-height:1.8}
+.uses+.note a{color:var(--green)}
+@media(max-width:900px){.work{grid-template-columns:1fr;gap:36px}.uses{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.uses{grid-template-columns:1fr}.work-img::before{display:none}}
+@media(min-width:901px){.facts div{padding:26px 22px}.facts b{font-size:18px;white-space:nowrap}}
+.hero,.sec.clip{overflow:hidden}
